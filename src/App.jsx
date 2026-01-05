@@ -16,4 +16,8 @@ function App() {
   );
 }
 
+<div className="pt-16">
+  {/* sections */}
+</div>
+
 export default App;
